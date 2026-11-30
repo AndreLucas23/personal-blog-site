@@ -10,7 +10,7 @@ markdown-it-py==4.2.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 mysql-connector-python==26.10.0
-packaging==26.3
+packaging==26.4
 pillow==13.0.0
 python-dotenv==1.2.4
 Werkzeug==3.1.9
